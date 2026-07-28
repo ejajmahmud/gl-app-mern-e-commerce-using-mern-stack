@@ -1,0 +1,136 @@
+/* Footer CSS - mobile-first, responsive, non-invasive */
+
+/* Container */
+.footer-container {
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Ensure the footer element itself fills width and uses the app background token */
+.footer-container footer {
+  width: 100%;
+  background: #EFF2F4; /* light gray from the design */
+  box-sizing: border-box;
+}
+
+/* Newsletter area */
+.footer-container .text-center {
+  padding: 1.25rem 1rem; /* 20px 16px */
+  text-align: center;
+}
+
+/* Main links area */
+.footer-container .bg-white {
+  padding: 1.5rem 1rem;
+  background: #FFFFFF;
+}
+
+/* Constrain inner content and ensure consistent side padding */
+.footer-container .max-w-7xl {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+/* Social icons sizing */
+.footer-container .social-icons svg {
+  width: 18px;
+  height: 18px;
+  display: inline-block;
+}
+
+/* Avoid styling every svg globally in the footer */
+.footer-container .social-icons svg:hover {
+  color: #2563eb;
+}
+
+/* App badges / store images */
+.footer-container .app-badge,
+.footer-container img.app-badge {
+  width: 140px;
+  max-width: 48%;
+  height: auto;
+}
+
+/* App badges container: stack on small screens, row on wider */
+.footer-container .app-badges {
+  display: flex;
+  align-items: center;
+}
+
+/* Ensure images shrink on very small devices */
+.footer-container .app-badge {
+  width: 120px;
+  max-width: 46%;
+}
+
+/* Bottom bar */
+.footer-container .bottom-bar,
+.footer-container .border-t {
+  border-top: 1px solid #DEE2E7;
+  padding: 1rem;
+}
+
+/* Optional sticky variant */
+.footer-container.footer-sticky > footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 50;
+  box-shadow: 0 -4px 24px rgba(0,0,0,0.06);
+}
+
+/* Typographic resets for footer headings */
+.footer-container h2,
+.footer-container h3,
+.footer-container h4 {
+  margin: 0 0 0.5rem 0;
+}
+
+/* Small screens adjustments */
+@media (min-width: 640px) {
+  .footer-container .text-center {
+    padding: 1.5rem 1.25rem;
+  }
+  .footer-container .bg-white {
+    padding: 2rem 1.25rem;
+  }
+}
+
+/* Medium screens */
+@media (min-width: 768px) {
+  .footer-container .text-center {
+    padding: 2.5rem 2rem;
+  }
+  .footer-container .bg-white {
+    padding: 3rem 2rem;
+  }
+  .footer-container img.app-badge {
+    width: 144px;
+  }
+
+  /* layout tweak: allow columns to wrap nicely */
+  .footer-container .max-w-7xl > * {
+    min-width: 180px;
+  }
+}
+
+/* Large screens */
+@media (min-width: 1024px) {
+  .footer-container .text-center {
+    padding: 3rem 3rem;
+  }
+  .footer-container .bg-white {
+    padding: 3.5rem 3rem;
+  }
+}
+
+/* Accessibility helpers */
+.footer-container a,
+.footer-container button {
+  outline-offset: 3px;
+}
+
+/* End of Footer CSS */
